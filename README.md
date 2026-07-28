@@ -31,10 +31,36 @@ Generated ResNet-18 sample artifacts are available under
 - [`resnet18.linalg.graph.json`](examples/resnet18/resnet18.linalg.graph.json):
   projected Linalg graph
 
-These are generated data artifacts, not project source code. The JSON snapshots
-use `zygon-viewer/graph/v5` from the current development line; the `v0.4.0`
-wheel in Releases uses Graph v4. Local source locations in the samples have
-been normalized to paths relative to the source repository.
+These are generated data artifacts, not project source code. Both JSON
+snapshots use `zygon-viewer/graph/v4` and were generated with the released
+`v0.4.0` Viewer wheel.
+
+### Open the samples
+
+After installing the matching wheels, run Model Explorer from the repository
+root. The FX sample is projected to Graph v4 at load time:
+
+```bash
+model-explorer examples/resnet18/resnet18.fx
+```
+
+The pre-projected Graph v4 JSON samples can be opened directly:
+
+```bash
+model-explorer examples/resnet18/resnet18.torch.graph.json
+model-explorer examples/resnet18/resnet18.linalg.graph.json
+```
+
+Multiple samples can also be loaded into one Model Explorer session:
+
+```bash
+model-explorer \
+  examples/resnet18/resnet18.torch.graph.json \
+  examples/resnet18/resnet18.linalg.graph.json
+```
+
+Model Explorer opens the web UI in a browser and keeps the server running in
+the terminal. Press `Ctrl+C` to stop it before changing wheel versions.
 
 ## Compatibility
 

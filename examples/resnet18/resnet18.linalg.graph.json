@@ -9,7 +9,6 @@
       },
       "id": "default",
       "label": "resnet18.linalg.mlir",
-      "memoryDependencies": [],
       "nodes": [
         {
           "attrs": [
@@ -20,14 +19,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "0"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "conv1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -70,14 +61,6 @@
               "value": "1"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "bn1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -116,14 +99,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "2"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "bn1.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -166,14 +141,6 @@
               "value": "3"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.conv1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -212,14 +179,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "4"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -262,14 +221,6 @@
               "value": "5"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -308,14 +259,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "6"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.conv2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -358,14 +301,6 @@
               "value": "7"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -404,14 +339,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "8"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn2.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -454,14 +381,6 @@
               "value": "9"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.conv1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -500,14 +419,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "10"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -550,14 +461,6 @@
               "value": "11"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -596,14 +499,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "12"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.conv2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -646,14 +541,6 @@
               "value": "13"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -692,14 +579,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "14"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn2.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -742,14 +621,6 @@
               "value": "15"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.conv1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -788,14 +659,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "16"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -838,14 +701,6 @@
               "value": "17"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -884,14 +739,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "18"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.conv2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -934,14 +781,6 @@
               "value": "19"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -980,14 +819,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "20"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn2.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -1030,14 +861,6 @@
               "value": "21"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.downsample.0.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1076,14 +899,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "22"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.downsample.1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1126,14 +941,6 @@
               "value": "23"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.downsample.1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1172,14 +979,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "24"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.conv1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1222,14 +1021,6 @@
               "value": "25"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1268,14 +1059,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "26"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn1.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -1318,14 +1101,6 @@
               "value": "27"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.conv2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1364,14 +1139,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "28"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1414,14 +1181,6 @@
               "value": "29"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn2.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1460,14 +1219,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "30"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.conv1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1510,14 +1261,6 @@
               "value": "31"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1556,14 +1299,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "32"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn1.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -1606,14 +1341,6 @@
               "value": "33"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.conv2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1652,14 +1379,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "34"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1702,14 +1421,6 @@
               "value": "35"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn2.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1748,14 +1459,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "36"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.downsample.0.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1798,14 +1501,6 @@
               "value": "37"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.downsample.1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1844,14 +1539,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "38"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.downsample.1.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -1894,14 +1581,6 @@
               "value": "39"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.conv1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -1940,14 +1619,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "40"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -1990,14 +1661,6 @@
               "value": "41"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2036,14 +1699,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "42"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.conv2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2086,14 +1741,6 @@
               "value": "43"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2132,14 +1779,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "44"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn2.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -2182,14 +1821,6 @@
               "value": "45"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.conv1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2228,14 +1859,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "46"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2278,14 +1901,6 @@
               "value": "47"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2324,14 +1939,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "48"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.conv2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2374,14 +1981,6 @@
               "value": "49"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2420,14 +2019,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "50"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn2.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -2470,14 +2061,6 @@
               "value": "51"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.downsample.0.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2516,14 +2099,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "52"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.downsample.1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2566,14 +2141,6 @@
               "value": "53"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.downsample.1.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2612,14 +2179,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "54"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.conv1.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2662,14 +2221,6 @@
               "value": "55"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn1.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2708,14 +2259,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "56"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn1.bias"
             },
             {
               "key": "viewer.parent_location",
@@ -2758,14 +2301,6 @@
               "value": "57"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.conv2.weight"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2804,14 +2339,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "58"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn2.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2854,14 +2381,6 @@
               "value": "59"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn2.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2900,14 +2419,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "60"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "fc.weight"
             },
             {
               "key": "viewer.parent_location",
@@ -2950,14 +2461,6 @@
               "value": "61"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "parameter"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "fc.bias"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -2996,14 +2499,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "62"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3046,14 +2541,6 @@
               "value": "63"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3092,14 +2579,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "64"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3142,14 +2621,6 @@
               "value": "65"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3188,14 +2659,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "66"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3238,14 +2701,6 @@
               "value": "67"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.0.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3284,14 +2739,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "68"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3334,14 +2781,6 @@
               "value": "69"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3380,14 +2819,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "70"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3430,14 +2861,6 @@
               "value": "71"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer1.1.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3476,14 +2899,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "72"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3526,14 +2941,6 @@
               "value": "73"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3572,14 +2979,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "74"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3622,14 +3021,6 @@
               "value": "75"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3668,14 +3059,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "76"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.downsample.1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3718,14 +3101,6 @@
               "value": "77"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.0.downsample.1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3764,14 +3139,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "78"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3814,14 +3181,6 @@
               "value": "79"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3860,14 +3219,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "80"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -3910,14 +3261,6 @@
               "value": "81"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer2.1.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -3956,14 +3299,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "82"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4006,14 +3341,6 @@
               "value": "83"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4052,14 +3379,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "84"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4102,14 +3421,6 @@
               "value": "85"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4148,14 +3459,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "86"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.downsample.1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4198,14 +3501,6 @@
               "value": "87"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.0.downsample.1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4244,14 +3539,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "88"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4294,14 +3581,6 @@
               "value": "89"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4340,14 +3619,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "90"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4390,14 +3661,6 @@
               "value": "91"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer3.1.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4436,14 +3699,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "92"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4486,14 +3741,6 @@
               "value": "93"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4532,14 +3779,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "94"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4582,14 +3821,6 @@
               "value": "95"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4628,14 +3859,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "96"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.downsample.1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4678,14 +3901,6 @@
               "value": "97"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.0.downsample.1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4724,14 +3939,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "98"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn1.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4774,14 +3981,6 @@
               "value": "99"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn1.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4820,14 +4019,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "100"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn2.running_mean"
             },
             {
               "key": "viewer.parent_location",
@@ -4870,14 +4061,6 @@
               "value": "101"
             },
             {
-              "key": "viewer.model_input_kind",
-              "value": "buffer"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "layer4.1.bn2.running_var"
-            },
-            {
               "key": "viewer.parent_location",
               "value": "@node:main::p_conv1_weight"
             },
@@ -4916,14 +4099,6 @@
             {
               "key": "viewer.model_input_index",
               "value": "102"
-            },
-            {
-              "key": "viewer.model_input_kind",
-              "value": "user"
-            },
-            {
-              "key": "viewer.model_input_name",
-              "value": "x"
             },
             {
               "key": "viewer.parent_location",
@@ -27066,5 +26241,5 @@
     }
   ],
   "label": "resnet18.linalg.mlir",
-  "schemaVersion": "zygon-viewer/graph/v5"
+  "schemaVersion": "zygon-viewer/graph/v4"
 }
